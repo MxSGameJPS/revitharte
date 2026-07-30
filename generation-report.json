@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-07-30T20:48:15.074Z",
+  "generatorVersion": 2,
+  "aiUsed": true,
+  "aiWarning": "",
+  "source": "Google Places + CRM",
+  "design": {
+    "direction": "editorial",
+    "heroLayout": "asymmetric",
+    "fontPair": "luxury",
+    "motion": "subtle",
+    "radius": "sharp",
+    "signatureLabel": "Prévia desenvolvida por Saulo Pavanello",
+    "colors": {
+      "primary": "#2E3B2C",
+      "accent": "#C08A62",
+      "background": "#F4F1EA",
+      "surface": "#EAE4D8",
+      "text": "#242019",
+      "muted": "#6B6459"
+    }
+  },
+  "audience": "Mulheres e homens de Dois Irmãos e região do Vale do Sinos que buscam cuidados estéticos com atendimento próximo, agendado e de confiança",
+  "pageJob": "Converter visitantes do Instagram em agendamentos, apresentando a clínica com um endereço digital próprio e credível no lugar do link na bio",
+  "photoAttributions": [
+    {
+      "name": "Revitharte1",
+      "uri": "https://maps.google.com/maps/contrib/106624199459882410253"
+    },
+    {
+      "name": "Marlene Lautharte",
+      "uri": "https://maps.google.com/maps/contrib/109942266114849198631"
+    }
+  ],
+  "validationRequired": true
+}
